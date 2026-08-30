@@ -1,0 +1,2 @@
+# shootingscript
+AUTO
